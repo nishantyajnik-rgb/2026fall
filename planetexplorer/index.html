@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nishant's Animated Screensaver</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main class="screen" id="screen">
+
+    <div class="solar-system" id="solar-system">
+        <div class="stars" id="stars"></div>
+
+        <div class="orbit orbit-outer" id="orbit-blue" data-orbit="blue">
+            <button type="button"
+                    class="planet blue"
+                    data-planet="blue"
+                    aria-label="Inspect Creative Projects">
+                <span class="planet-tag">Projects</span>
+            </button>
+        </div>
+
+        <div class="orbit orbit-middle" id="orbit-pink" data-orbit="pink">
+            <button type="button"
+                    class="planet pink"
+                    data-planet="pink"
+                    aria-label="Inspect Cool Sites">
+                <span class="planet-tag">Cool Sites</span>
+            </button>
+        </div>
+
+        <div class="orbit orbit-inner" id="orbit-amber" data-orbit="amber">
+            <button type="button"
+                    class="planet amber"
+                    data-planet="amber"
+                    aria-label="Inspect Socials & Bookmarks">
+                <span class="planet-tag">Socials</span>
+            </button>
+        </div>
+
+        <a href="https://open.spotify.com/playlist/0BppnA6ocAJ1xK5yRwHcYf?si=0afd6c0602e14fc9"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="sun"
+           aria-label="Open Spotify Playlist">
+            <span class="sun-tag">Spotify Vibe ↗</span>
+        </a>
+    </div>
+
+    <section class="planet-modal" id="planet-modal" aria-hidden="true">
+        <div class="modal-header">
+            <div>
+                <span class="modal-badge" id="modal-badge">Orbit</span>
+                <h2 class="modal-title" id="modal-title">Category</h2>
+            </div>
+            <button type="button" class="reverse-btn" id="reverse-orbit-btn">
+                ↻ Reverse Orbit
+            </button>
+        </div>
+
+        <ul class="link-list" id="modal-links">
+        </ul>
+
+        <button type="button" class="back-btn" id="back-btn">
+            ← Back to Solar System
+        </button>
+    </section>
+
+    <div class="controls" id="controls">
+        <div class="button-row">
+            <button type="button" class="control-btn" id="pause-btn">Pause</button>
+            <button type="button" class="control-btn secondary" id="reverse-all-btn">Reverse All</button>
+        </div>
+        <p class="hint-text">Click a planet to zoom &amp; explore • Click the sun for Spotify</p>
+    </div>
+
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
